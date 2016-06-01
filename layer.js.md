@@ -1,6 +1,5 @@
-
 function layer(ops){
-
+	
 	var layerText=ops.layerText,
 		autoClose=ops.autoClose,
 		layerKind=ops.layerKind;
