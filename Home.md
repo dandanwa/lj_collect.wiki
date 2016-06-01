@@ -1,5 +1,6 @@
 
 移动端弹窗
+
 function layer(ops){
 	
 	var layerText=ops.layerText,
