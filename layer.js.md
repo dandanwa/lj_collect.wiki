@@ -1,4 +1,4 @@
-```* ```//移动端弹窗
+* ```* ```//移动端弹窗
 
 function layer(ops){
 	
@@ -87,15 +87,24 @@ function ableScroll(){
 
 //调用方法：
 layer({
+
  	layerKind:'confirm',
+
  	layerText:'这是一个确认弹窗！',
+
  	autoClose:true,
+
  	callback:fun1
+
  });
+
  		
  function fun1(){
+
       alert(1);
+
  } ;
+
 
 //样式：
 .layer-table{
