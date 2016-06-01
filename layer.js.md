@@ -71,17 +71,28 @@ function layer(ops){
 };
 
 var mo=function(e){e.preventDefault();};
+
 /***禁止滑动***/
+
 function stopScroll(){
-        document.body.style.overflow='hidden';        
+
+        document.body.style.overflow='hidden';  
+      
         document.addEventListener("touchmove",mo,false);//禁止页面滑动
+
 };
 
+
 /***取消滑动限制***/
+
 function ableScroll(){
+
         document.body.style.overflow='';//出现滚动条
-        document.removeEventListener("touchmove",mo,false);        
+
+        document.removeEventListener("touchmove",mo,false);  
+      
 };
+
 
 
 
@@ -107,52 +118,101 @@ layer({
 
 
 //样式：
+
 .layer-table{
+
 	position:fixed;
+
 	left:0;
+
 	top:0;
+
 	z-index:999;
+
 	width:100%;
+
 	height:100%;
+
 	background-color:rgba(0,0,0,0.5);
+
 	display:table;
+
 }
+
 .layer-table .table-cell{
+
 	display:table-cell;
+
 	height:100%;
+
 	vertical-align: middle;
+
 }
+
 .layer-table .layer-con{
+
 	width:5.8rem;
+
 	margin:-1rem auto 0;
+
 	font-size:.26rem;
+
 }
+
 .layer-table .layer-text{
+
 	padding:.5rem .3rem;
+
 	background-color:#fff;
+
 	border-radius:.2rem .2rem 0 0;
+
 	color:#333;
+
 	line-height:.4rem;
+
 	border-bottom:1px #e6e6e6 solid;
+
 }
+
 .layer-table .layer-btn{
+
 	background-color:#fff;
+
 	border-radius:0 0 .2rem .2rem;
+
 	overflow:hidden;
+
 	height:.78rem;
+
 	line-height:.78rem;
+
 }
+
 .layer-table .layer-btn a{
+
 	float:left;
+
 	color:#ff924a;
+
 	width:100%;
+
 	text-align:center;
+
 	
 }
+
 .layer-table .layer-btn a.confirm{
+
 	width:50%;
+
 	box-sizing:border-box;
+
 }
+
 .layer-table .layer-btn a.confirm:first-child{
+
 	border-right:1px #e6e6e6 solid;
+
 }
+
